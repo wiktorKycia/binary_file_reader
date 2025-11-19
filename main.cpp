@@ -9,7 +9,7 @@ using namespace std;
  * @param a: a byte to show
  * @param sep: a string separator to display at the end
  */
-void print_bit_representation(char& a, char* sep = " ")
+void print_bit_representation(char& a, string sep = " ")
 {
     for(int i = 7; i >= 0; i--)
     {
@@ -25,7 +25,7 @@ void printFile(string fileName, int columns = 8)
 
     char _byte = 0b00000000;
     int i = 0;
-    char* sep = " ";
+    string sep = " ";
 
     while(!file.eof())
     {
@@ -44,7 +44,6 @@ void printFile(string fileName, int columns = 8)
         i++;
     }
 
-
     file.close();
 }
 
@@ -54,6 +53,7 @@ int main()
     cout << "Podaj nazwę pliku do otwarcia: " << endl;
     string fileName;
     getline(cin, fileName);
+    printFile(fileName);
 
     return 0;
 }
