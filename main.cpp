@@ -24,7 +24,7 @@ void printFile(string fileName, int columns = 8)
     file.open(fileName, ios::in | ios::binary);
 
     char _byte = 0b00000000;
-    int i = 0;
+    int i = 1;
     string sep = " ";
 
     while(!file.eof())
